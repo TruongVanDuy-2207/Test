@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>7Moutains — Thời trang hằng ngày</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- DauTrangDiDong -->
+    <header class="site-header" id="siteHeader">
+      <div class="announcement-bar">
+        <p>Giao hàng toàn quốc · Đổi trả trong 7 ngày</p>
+      </div>
+
+      <div class="top-bar">
+        <button type="button" class="brand-link" data-nav="home" aria-label="7Moutains - Về trang chủ">
+          <img src="assets/5ba5af087bd97138.svg" alt="" width="23" height="23" />
+          <span class="brand-wordmark">7Moutains</span>
+        </button>
+
+        <div class="top-utilities">
+          <button type="button" class="icon-btn" id="btnOpenSearch" aria-label="Tìm kiếm sản phẩm">
+            <img src="assets/9e3387bf53dd9347.svg" alt="" width="21" height="21" />
+          </button>
+          <button type="button" class="icon-btn icon-btn-bag" data-nav="cart" aria-label="Giỏ hàng">
+            <img src="assets/8502f88f7a9650f7.svg" alt="" width="21" height="21" />
+            <span class="bag-badge hidden" id="headerBagBadge">0</span>
+          </button>
+        </div>
+      </div>
+
+      <nav class="mobile-nav" aria-label="Điều hướng chính">
+        <div class="mobile-nav-inner">
+          <button type="button" class="mobile-nav-item" data-nav="home" data-tab="home">
+            <img src="assets/0054b3d51bfdd94a.svg" alt="" width="19" height="19" />
+            <span>Trang chủ</span>
+          </button>
+          <button type="button" class="mobile-nav-item" data-nav="products" data-tab="products">
+            <img src="assets/b31bfb38d9244b42.svg" alt="" width="19" height="19" />
+            <span>Sản phẩm</span>
+          </button>
+          <button type="button" class="mobile-nav-item" data-nav="cart" data-tab="cart">
+            <img src="assets/2c8f5e04db2e87f9.svg" alt="" width="19" height="19" />
+            <span>Giỏ hàng</span>
+          </button>
+          <button type="button" class="mobile-nav-item" data-nav="account" data-tab="account">
+            <img src="assets/edbe8488d2c77deb.svg" alt="" width="19" height="19" />
+            <span>Tài khoản</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Dynamic View -->
+    <main id="appMain" class="app-main"></main>
+
+    <!-- ChanTrangDiDong -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-columns">
+          <div class="footer-brand-block">
+            <button type="button" class="brand-link" data-nav="home">
+              <img src="assets/5ba5af087bd97138.svg" alt="" width="23" height="23" />
+              <span class="brand-wordmark">7Moutains</span>
+            </button>
+            <p class="footer-tagline">
+              Thời trang dễ mặc, giá vừa túi tiền cho những ngày thật là mình.
+            </p>
+          </div>
+
+          <div class="footer-link-groups">
+            <div class="footer-group">
+              <p class="footer-group-title">Mua sắm</p>
+              <button type="button" class="footer-link" data-cat="Tất cả danh mục">Tất cả sản phẩm</button>
+              <button type="button" class="footer-link" data-cat="Áo và áo khoác">Áo và áo khoác</button>
+              <button type="button" class="footer-link" data-cat="Quần dài">Quần dài</button>
+            </div>
+            <div class="footer-group">
+              <p class="footer-group-title">Hỗ trợ</p>
+              <button type="button" class="footer-link" data-nav="cart">Xem giỏ hàng</button>
+              <button type="button" class="footer-link" data-nav="account">Tài khoản của tôi</button>
+              <p class="footer-static-text">Đổi trả trong 7 ngày</p>
+            </div>
+          </div>
+
+          <div class="footer-group">
+            <p class="footer-group-title">Liên hệ</p>
+            <p class="footer-static-text">hello@7moutains.vn</p>
+            <p class="footer-static-text">0901 707 707</p>
+            <p class="footer-static-text">Instagram · Facebook</p>
+          </div>
+        </div>
+
+        <div class="footer-copyright">
+          <span>© 2026 7Moutains</span>
+          <span>Việt Nam  /  VNĐ</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal / Overlay Root -->
+  <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modalContainer" class="modal-container"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/modals.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
